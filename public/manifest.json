@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "SALZ-COACH Mobile",
+  "short_name": "SALZ-COACH",
+  "description": "Chemie-Trainer für den österreichischen Unterricht (SEK 1 & SEK 2): Salzformeln bilden, Salze benennen & Fehler finden.",
+  "lang": "de-AT",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#f8fafc",
+  "background_color": "#f8fafc",
+  "icons": [
+    {
+      "src": "./pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

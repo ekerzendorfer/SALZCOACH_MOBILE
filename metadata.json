@@ -1,0 +1,6 @@
+{
+  "name": "SALZ-COACH Mobile",
+  "description": "Mobile-First Chemie-Lern-App für den österreichischen Unterricht (SEK 1 & SEK 2) zum Bilden von Salzformeln und Benennen von Salzen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
